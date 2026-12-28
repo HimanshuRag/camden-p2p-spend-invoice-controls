@@ -1,0 +1,15 @@
+check_no,check_name,result,expectation
+1,Rows loaded,65631.0,Matches source row count
+2,Duplicate line_id (unique_identifier),0.0,0
+3,Rows outside financial year 2025/26 dates,0.0,0
+4,"Rows with null date, supplier, purpose, unit or amount",1.0,0
+5,Rows below 500 GBP (dataset is spend over 500),0.0,0
+6,Negative amounts (credit notes / reversals),0.0,Informational
+7,Rows with non-zero irrecoverable VAT,0.0,Informational (field populated?)
+8,Weekend payment dates,0.0,0
+9,Rows with redacted or blank supplier name,10269.0,Informational
+10,Distinct redaction tokens in supplier name,3.0,1 (one standard token)
+11,Rows with redacted purpose,2007.0,Informational
+12,Purposes not mapped to a spend category,0.0,0
+13,Purposes mapped to Other / unclassified,166.0,Low
+14,Rows with blank supplier name,1.0,0

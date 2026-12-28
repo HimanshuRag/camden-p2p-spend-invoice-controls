@@ -1,0 +1,18 @@
+category,addressable,recurring_schedule,lines,spend_gbp,spend_share_pct,named_suppliers
+Capital works and construction,True,False,7074,207813891.22,23.92,500
+Social care placements and packages,True,True,32025,143816465.24,16.56,617
+"Payroll, tax and pension deductions",False,True,156,133243930.14,15.34,14
+Inter-public-body and pass-through payments,False,False,2178,99874879.51,11.5,224
+Repairs and building maintenance,True,False,7253,55727640.3,6.42,405
+"Property, rents and service charges",True,True,2251,49807019.25,5.73,193
+Redacted purpose,False,False,2007,35122819.33,4.04,32
+"Facilities, fleet and operational supplies",True,False,4333,34526122.3,3.97,492
+Professional services,True,False,4629,25229773.66,2.9,586
+"Statutory, levies and financial transfers",False,False,290,21528448.77,2.48,70
+Grants and contributions,False,False,746,18017096.24,2.07,254
+Energy and utilities,True,False,285,16319281.68,1.88,23
+Insurance,True,False,400,9990724.86,1.15,62
+ICT and telecoms,True,False,448,5498727.74,0.63,88
+Education placements and school payments,True,True,518,5373495.21,0.62,69
+"Workforce, training and subscriptions",True,False,872,3592764.28,0.41,302
+Other / unclassified,True,False,166,3223381.18,0.37,71

@@ -1,0 +1,211 @@
+purpose,category,recurring_schedule,addressable
+AOV Maintenance,Repairs and building maintenance,False,True
+ASB Preventative Works,Repairs and building maintenance,False,True
+Actuarial Fees,Professional services,False,True
+Advertising Publicity and Marketing,"Facilities, fleet and operational supplies",False,True
+After Care Support,Social care placements and packages,True,True
+Asbestos works,Capital works and construction,False,True
+Audit Fees,Professional services,False,True
+Benefits Income Support,"Statutory, levies and financial transfers",False,False
+Books Publications and Resources,"Facilities, fleet and operational supplies",False,True
+Booster Sets Maintenance,Repairs and building maintenance,False,True
+Bulk Gas Maintenance,Repairs and building maintenance,False,True
+Business Improvement District Creditor,"Statutory, levies and financial transfers",False,False
+Business Rates Payable,"Statutory, levies and financial transfers",False,False
+CCG Contracts,Inter-public-body and pass-through payments,False,False
+Capital CIL and S106,Capital works and construction,False,True
+Capital Capitalised Internal Costs,Capital works and construction,False,True
+Capital Consultancy,Capital works and construction,False,True
+Capital Costs Of Sale,Capital works and construction,False,True
+Capital Decant Costs,Capital works and construction,False,True
+Capital Demolition and Site Clearance,Capital works and construction,False,True
+Capital ICT Hardware,Capital works and construction,False,True
+Capital ICT Software,Capital works and construction,False,True
+Capital Leasehold Buybacks,Capital works and construction,False,True
+Capital Main Works,Capital works and construction,False,True
+Capital Other Project Costs,Capital works and construction,False,True
+Capital Other Works,Capital works and construction,False,True
+Capital Planning and Building Reg Fees,Capital works and construction,False,True
+Capital Professional Fees,Capital works and construction,False,True
+Capital Statutory Consultation,Capital works and construction,False,True
+Catering Services,"Facilities, fleet and operational supplies",False,True
+Catering and Vending Supplies,"Facilities, fleet and operational supplies",False,True
+Cleaning Materials,"Facilities, fleet and operational supplies",False,True
+Cleaning Services,"Facilities, fleet and operational supplies",False,True
+Client Allowances Social Services,Social care placements and packages,True,True
+Client Expenses Third Party,Social care placements and packages,True,True
+Client Support Third Party,Social care placements and packages,True,True
+Client Transport,"Facilities, fleet and operational supplies",False,True
+Clothes Uniform and Laundry,"Facilities, fleet and operational supplies",False,True
+Communal Heating Maintenance,Repairs and building maintenance,False,True
+Community Support,Social care placements and packages,True,True
+Community Support Direct Payments for Carers,Social care placements and packages,True,True
+Company Administration Costs,Professional services,False,True
+Compensation,Other / unclassified,False,True
+Conference Expenses,"Workforce, training and subscriptions",False,True
+Consultancy Fees,Professional services,False,True
+Consultation and Engagement,Professional services,False,True
+Contributions to Transport Related Provisions,Grants and contributions,False,False
+Cremation and Burial Costs,"Facilities, fleet and operational supplies",False,True
+Custodian Fees,"Statutory, levies and financial transfers",False,False
+Damp & Mould,Capital works and construction,False,True
+Debt Collection and Recovery Costs,Professional services,False,True
+Deprivation,Social care placements and packages,True,True
+Disclosure Barring Service Checks,Professional services,False,True
+Disrepair Works,Capital works and construction,False,True
+Door Entry Systems Maintenance,Repairs and building maintenance,False,True
+Dry Risers Maintenance,Repairs and building maintenance,False,True
+Electrical Equipment Maintenance,Repairs and building maintenance,False,True
+Electrical Testing,Repairs and building maintenance,False,True
+Electricity,Energy and utilities,False,True
+Emergency Lighting Maintenance,Repairs and building maintenance,False,True
+Employees Contribution,"Payroll, tax and pension deductions",True,False
+Estate Lighting Maintenance,Repairs and building maintenance,False,True
+Events,"Facilities, fleet and operational supplies",False,True
+Exam Fees,"Workforce, training and subscriptions",False,True
+External Works,Capital works and construction,False,True
+Facilities Management,"Facilities, fleet and operational supplies",False,True
+Fairer Charging Community Based,Social care placements and packages,True,True
+Fairer Charging Nursing Care Income,"Statutory, levies and financial transfers",False,False
+Fairer Charging Residential Care Income,"Statutory, levies and financial transfers",False,False
+Family Assessments,Social care placements and packages,True,True
+Fees and Charges Other Non VATable,Other / unclassified,False,True
+Fees and Charges Other VATable,Other / unclassified,False,True
+Fire Alarms Maintenance,Repairs and building maintenance,False,True
+Fire Safety Equip Maintenance,Repairs and building maintenance,False,True
+Fire Safety Works,Capital works and construction,False,True
+Fixtures and Fittings Attached to Building,Repairs and building maintenance,False,True
+Foster Carer Retainer,Social care placements and packages,True,True
+Foster Respite Care,Social care placements and packages,True,True
+Gas,Energy and utilities,False,True
+General Contingency,Other / unclassified,False,True
+Government Grants Revenue Income Ringfenced,"Statutory, levies and financial transfers",False,False
+Grants and Contributions,Grants and contributions,False,False
+Grounds Maintenance Costs,Repairs and building maintenance,False,True
+Health and Safety Works,Repairs and building maintenance,False,True
+Highway Services,"Facilities, fleet and operational supplies",False,True
+Hire Equipment Furniture and Materials,"Facilities, fleet and operational supplies",False,True
+ICT Hardware,ICT and telecoms,False,True
+ICT Licences,ICT and telecoms,False,True
+ICT Maintenance and Support,Repairs and building maintenance,False,True
+ICT Software,ICT and telecoms,False,True
+In House Foster Care Long Term,Social care placements and packages,True,True
+In House Foster Care Short Term,Social care placements and packages,True,True
+Individual Heating Maintenance,Repairs and building maintenance,False,True
+Insurance Claims expenditure,Insurance,False,True
+Insurance Excl Premises and Transport,Insurance,False,True
+Insured Repairs,Repairs and building maintenance,False,True
+Internal Recharges Expenditure,"Statutory, levies and financial transfers",False,False
+Internet Costs,ICT and telecoms,False,True
+Investment and Advisors Fees,Professional services,False,True
+Joint Authorities Payments,"Statutory, levies and financial transfers",False,False
+Land Line Telephone Costs,ICT and telecoms,False,True
+Lease Equipment Furniture and Materials,"Facilities, fleet and operational supplies",False,True
+Leaving Care Aftercare Grant,Grants and contributions,False,False
+Legal Disbursements,Professional services,False,True
+Legal Fees,Professional services,False,True
+Levies Paid,"Statutory, levies and financial transfers",False,False
+Lift Maintenance,Repairs and building maintenance,False,True
+Long Term Non Government Grant Receipts in Advance Capital,"Statutory, levies and financial transfers",False,False
+Long Term Nursing Care Block Contract,Social care placements and packages,True,True
+Long Term Nursing Care Spot Contract,Social care placements and packages,True,True
+Long Term Residential Block Contract,Social care placements and packages,True,True
+Long Term Residential Spot Contract,Social care placements and packages,True,True
+Long Term Support Community Day Services,Social care placements and packages,True,True
+Long Term Support Community Direct Payments,Social care placements and packages,True,True
+Long Term Support Community Homecare,Social care placements and packages,True,True
+Long Term Support Community Supported Accommodation,Social care placements and packages,True,True
+Looked After Children Birthday Holiday,Social care placements and packages,True,True
+Looked After Cost Other,Social care placements and packages,True,True
+Maintenance Equipment Furniture and Materials,Repairs and building maintenance,False,True
+Maintenance Materials,Repairs and building maintenance,False,True
+Major Repairs and Structural,Capital works and construction,False,True
+Membership and Subscriptions,"Workforce, training and subscriptions",False,True
+Miscellaneous Expenses,Other / unclassified,False,True
+Mobile Phone Costs,ICT and telecoms,False,True
+NHS Funded Nursing Care,Social care placements and packages,True,True
+Non Government Grants Revenue Income Ringfenced,"Statutory, levies and financial transfers",False,False
+Non Staff Training,"Workforce, training and subscriptions",False,True
+Occupational Health,"Workforce, training and subscriptions",False,True
+Other Building Repairs,Repairs and building maintenance,False,True
+Other Contributions and Reimbursements Income,"Statutory, levies and financial transfers",False,False
+Other Creditors Central Government Bodies,"Statutory, levies and financial transfers",False,False
+Other Creditors NHS Bodies,"Statutory, levies and financial transfers",False,False
+Other Creditors Other Entities and Individuals,"Statutory, levies and financial transfers",False,False
+Other Mechanical Maintenance,Repairs and building maintenance,False,True
+Other Sales VATable,Other / unclassified,False,True
+Other Vehicle Costs,"Facilities, fleet and operational supplies",False,True
+PAYE and NI Creditor,"Payroll, tax and pension deductions",True,False
+Payment to Gov Dept General,"Statutory, levies and financial transfers",False,False
+Payment to Health Authorities,Inter-public-body and pass-through payments,False,False
+Payment to Other Local Authorities,Inter-public-body and pass-through payments,False,False
+Payment to Private Sector Landlords PSL,"Property, rents and service charges",True,True
+Payroll Voluntary Deductions,"Payroll, tax and pension deductions",True,False
+Pest Control Costs,Repairs and building maintenance,False,True
+Pharmacy LCS,Inter-public-body and pass-through payments,False,False
+Photocopying,"Facilities, fleet and operational supplies",False,True
+Postage and Courier Services,"Facilities, fleet and operational supplies",False,True
+Premises Hire Facilities,"Property, rents and service charges",True,True
+Premises Insurance,Insurance,False,True
+Printing,"Facilities, fleet and operational supplies",False,True
+Professional Services General,Professional services,False,True
+Property Alteration for Disability,Capital works and construction,False,True
+Property Improvement,Capital works and construction,False,True
+Property Letting Costs,"Property, rents and service charges",True,True
+Property Management Fees,"Property, rents and service charges",True,True
+Property Refurb - In-House Team,Capital works and construction,False,True
+Property Refurbishment,Capital works and construction,False,True
+Property Service Charges,"Property, rents and service charges",True,True
+Purchase Equipment Furniture and Materials,"Facilities, fleet and operational supplies",False,True
+Purchase of Vehicles Related Costs,"Facilities, fleet and operational supplies",False,True
+REDACTED,Redacted purpose,False,False
+Reactive Repairs,Repairs and building maintenance,False,True
+Recharged Grant Expenditure,Grants and contributions,False,False
+Recharges SLA Expenditure,"Statutory, levies and financial transfers",False,False
+Recycling Costs,"Facilities, fleet and operational supplies",False,True
+Refuse Collection Costs,"Facilities, fleet and operational supplies",False,True
+Refuse Containers and Litter Bins,"Facilities, fleet and operational supplies",False,True
+Relocation Costs,"Facilities, fleet and operational supplies",False,True
+Removal Services,"Facilities, fleet and operational supplies",False,True
+Rent Allowances Costs,"Property, rents and service charges",True,True
+Rents Payable,"Property, rents and service charges",True,True
+Residence Orders,Social care placements and packages,True,True
+Respite Care,Social care placements and packages,True,True
+Responsive Repairs Costs,Repairs and building maintenance,False,True
+School Fees,Education placements and school payments,True,True
+Schools Creditors,Inter-public-body and pass-through payments,False,False
+Schools Special Needs Formula Devolved Funding,Inter-public-body and pass-through payments,False,False
+Schools Special Needs Top Up Funding,Inter-public-body and pass-through payments,False,False
+Schools Transfer Payment,Inter-public-body and pass-through payments,False,False
+Secure Placements,Social care placements and packages,True,True
+Security Services Excluding Premises,"Facilities, fleet and operational supplies",False,True
+Security of Premises,"Facilities, fleet and operational supplies",False,True
+Service Charges,"Property, rents and service charges",True,True
+Short Term Residential Spot Contract,Social care placements and packages,True,True
+Short Term Support Other,Social care placements and packages,True,True
+Shutters & Gates Maintenance,Repairs and building maintenance,False,True
+Specialist Equipment for Service Provision,"Facilities, fleet and operational supplies",False,True
+Sprinklers Maintenance,Repairs and building maintenance,False,True
+Staff Development and Training,"Workforce, training and subscriptions",False,True
+Staff Other Expenses,"Workforce, training and subscriptions",False,True
+Staff Recruitment Costs,"Workforce, training and subscriptions",False,True
+Stationery,"Facilities, fleet and operational supplies",False,True
+Storage and Archiving,"Facilities, fleet and operational supplies",False,True
+Sundry Control Account,"Statutory, levies and financial transfers",False,False
+Sundry Equipment Maintenance,Repairs and building maintenance,False,True
+Supported Childminding Costs,Social care placements and packages,True,True
+Suspension of Parking Bays Income,"Statutory, levies and financial transfers",False,False
+Third Party Payment Not Government,Inter-public-body and pass-through payments,False,False
+Third Party Travel,"Facilities, fleet and operational supplies",False,True
+Translators and Interpreters,Professional services,False,True
+Transport Costs Staff,"Workforce, training and subscriptions",False,True
+Transport Fuel,"Facilities, fleet and operational supplies",False,True
+Transport Insurance,Insurance,False,True
+Tree Works,Repairs and building maintenance,False,True
+Unallocated Assets,"Statutory, levies and financial transfers",False,False
+Vehicle Hire,"Facilities, fleet and operational supplies",False,True
+Vehicle Repairs and Maintenance,Repairs and building maintenance,False,True
+Voids Social Care,Social care placements and packages,True,True
+Water Services Maintenance,Repairs and building maintenance,False,True
+Water Tanks Maintenance,Repairs and building maintenance,False,True
+Water and Sewerage,Energy and utilities,False,True

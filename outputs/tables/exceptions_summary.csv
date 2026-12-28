@@ -1,0 +1,8 @@
+test_id,test_name,groups,lines,excess_lines,value_gbp
+T01,Exact duplicate lines - all named suppliers,3384,10574.0,7190.0,43472677.23
+T01a,Exact duplicate lines - recurring-schedule categories (expected repeats),2312,7311.0,4999.0,22955479.91
+T01b,"Exact duplicate lines - other categories, line >= min review value",776,2222.0,1446.0,19990660.9
+T02,Near-duplicate: same supplier and amount repaid within window,4827,1285.0,1285.0,7242245.44
+T03,Possible split payments around threshold,204,673.0,,8415483.87
+T04,"Round-sum payments >= 10,000 (addressable)",340,340.0,,16143000.0
+QUEUE,Review queue (distinct lines flagged by T01b-T04),,3712.0,,57006800.56
